@@ -16,18 +16,23 @@
 ### Sessions
 `GET /api/auth/`
 
-Returns the information for the logged in user
-POST /api/auth/signup
+* Returns the information for the logged in user
 
-Signs a new user up
-POST /api/auth/login
+`POST /api/auth/signup`
 
-Logs in a user
-DELETE /api/auth/
+* Signs a new user up
 
-Logs out a user
-Systems
-GET /api/systems/
+`POST /api/auth/login`
+
+* Logs in a user
+
+`DELETE /api/auth/`
+
+* Logs out a user
+
+### Systems
+
+`GET /api/systems/`
 
 Returns the information for all systems
 POST /api/systems/
