@@ -39,9 +39,9 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Rides Car
+## Cars
 
-### Create new Car
+### Create a new Car
 
 * As a logged in user, I want to be able to post a new Car for sale.
   * When I'm on the `/users/:id/your-garage` page:
@@ -65,7 +65,7 @@
     * I can view the Cars that I have posted for sale.
       * So that I can keep track of the Cars I have available for sale.
 
-### Updating Car
+### Updating Cars
 
 * As a logged in user, I want to be able to edit my Cars for sale by clicking an Edit button associated with the Car.
   * When I'm on the `/users/:id/your-garage` pages:
@@ -79,9 +79,9 @@
     * I can click "Delete" to permanently delete a Car I have posted.
       * So that when I realize I no longer want to sell that Car, I can easily remove it.
 
-## Rides Reviews
+## Reviews
 
-### Create new Review
+### Create a new Review
 
 * As a logged in user, I want to be able to post a new Review.
   * When I'm on the `/cars/:id/reviews` page:
@@ -109,9 +109,9 @@
     * I can click "Delete" to permanently delete a Review I have posted.
       * So that when I realize I no longer want to leave a Review for a car, I can easily remove it.
 
-## Rides Images
+## Images
 
-### Create new Image
+### Create a new Image
 
 * As a logged in user, I want to be able to post a new Image for a Car I have available for sale.
   * When I'm on the `/cars/:id/images` page:
@@ -139,9 +139,9 @@
     * I can click "Delete" to permanently delete an Image I have posted.
       * So that when I realize I no longer want to have a particular Image for a car, I can easily remove it.
 
-## Rides Saved Cars
+## Saved Cars
 
-### Create new Saved Car
+### Create a new Saved Car
 
 * As a logged in user, I want to be able to save a Car I am interested in purchasing.
   * When I'm on the `/cars/:id` page:
@@ -162,7 +162,7 @@
     * I can click "Remove" to permanently remove a Car I have previously Saved.
       * So that when I realize I am no longer interested in a particular Car, I can easily remove it.
 
-## Rides Contact Seller
+## Contact Seller
 
 ### Contact Seller
 
