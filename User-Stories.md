@@ -161,3 +161,12 @@
   * When I'm on the `/users/:id/saved-cars` page:
     * I can click "Remove" to permanently remove a Car I have previously Saved.
       * So that when I realize I am no longer interested in a particular Car, I can easily remove it.
+
+## Rides Contact Seller
+
+### Contact Seller via Email
+
+* As a logged in user, I want to be able to contact the Seller of a Car I am interested in purchasing.
+  * When I'm on the `/cars/:id` page:
+    * I can contact a seller of a Car easily by filling out a short form and clicking a "Check Availability" button.
+      * So that I can express my interest in purchasing the Car and be contacted by the Seller.
