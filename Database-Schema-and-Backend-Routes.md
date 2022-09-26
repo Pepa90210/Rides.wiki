@@ -5,6 +5,7 @@
 ## Backend Routes
 
 ### Users
+
 `GET /api/users/`
 
 * Returns the information for all users
@@ -14,6 +15,7 @@
 * Returns the information for one user
 
 ### Sessions
+
 `GET /api/auth/`
 
 * Returns the information for the logged in user
@@ -34,46 +36,62 @@
 
 `GET /api/systems/`
 
-Returns the information for all systems
-POST /api/systems/
+* Returns the information for all systems
 
-Creates a new system
-GET /api/systems/:id
+`POST /api/systems/`
 
-Returns the information for one system
-DELETE /api/systems/:id
+* Creates a new system
 
-Deletes a system
-Characters
-GET /api/characters/
+`GET /api/systems/:id`
 
-Returns the information for all characters
-POST /api/characters/
+* Returns the information for one system
 
-Creates a new character
-GET /api/characters/:id
+`DELETE /api/systems/:id`
 
-Returns the information for one character
-PUT /api/characters/:id
+* Deletes a system
 
-Edits the information for one character
-DELETE /api/characters/:id
+### Characters
 
-Deletes a character
-POST /api/characters/:id/comments/
+`GET /api/characters/`
 
-Creates a new comment for a specific character
-Comments
-PUT /api/comments/:id
+* Returns the information for all characters
 
-Edits a comment
-DELETE /api/comments/:id
+`POST /api/characters/`
 
-Deletes a comment
-Images
-POST /api/images/
+* Creates a new character
 
-Creates a new image
-DELETE /api/images/:id
+`GET /api/characters/:id`
 
-Deletes an image
+* Returns the information for one character
+
+`PUT /api/characters/:id`
+
+* Edits the information for one character
+
+`DELETE /api/characters/:id`
+
+* Deletes a character
+
+`POST /api/characters/:id/comments/`
+
+* Creates a new comment for a specific character
+
+### Comments
+
+`PUT /api/comments/:id`
+
+* Edits a comment
+
+`DELETE /api/comments/:id`
+
+* Deletes a comment
+
+### Images
+
+`POST /api/images/`
+
+* Creates a new image
+
+`DELETE /api/images/:id`
+
+* Deletes an image
