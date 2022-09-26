@@ -103,3 +103,17 @@
 `DELETE /api/cars/:id/saved-cars`
 
 * Removes a car from the user's saved cars list
+
+### Car Features
+
+`GET /api/cars/:id/features`
+
+* Return all the features of a car
+
+`POST /api/cars/:id/features`
+
+* Add a feature to a car
+
+`DELETE /api/cars/:id/features/:id`
+
+* Remove a feature from a car
