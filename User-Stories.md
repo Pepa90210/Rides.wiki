@@ -164,7 +164,7 @@
 
 ## Rides Contact Seller
 
-### Contact Seller via Email
+### Contact Seller
 
 * As a logged in user, I want to be able to contact the Seller of a Car I am interested in purchasing.
   * When I'm on the `/cars/:id` page:
