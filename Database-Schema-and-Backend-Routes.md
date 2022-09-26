@@ -7,12 +7,14 @@
 ### Users
 `GET /api/users/`
 
-Returns the information for all users
-GET /api/users/:id
+* Returns the information for all users
 
-Returns the information for one user
-Sessions
-GET /api/auth/
+`GET /api/users/:id`
+
+* Returns the information for one user
+
+### Sessions
+`GET /api/auth/`
 
 Returns the information for the logged in user
 POST /api/auth/signup
