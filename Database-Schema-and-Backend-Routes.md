@@ -78,7 +78,7 @@
 
 * Returns the images for a car
 
-`POST /api/images/`
+`POST /api/images`
 
 * Creates a new image
 
