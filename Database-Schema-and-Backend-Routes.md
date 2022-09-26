@@ -96,10 +96,10 @@
 
 * Returns the saved cars for a user
 
-`POST /api/saved-cars`
+`POST /api/cars/:id/saved-cars`
 
 * Adds a new saved car to a user
 
-`DELETE /api/saved-cars`
+`DELETE /api/cars/:id/saved-cars`
 
 * Removes a car from the user's saved cars list
