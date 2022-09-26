@@ -12,7 +12,7 @@
 
 `GET /api/users/:id`
 
-* Returns the information for one user
+* Returns the information for one user including their garage (cars they have for sale)
 
 ### Sessions
 
@@ -32,66 +32,74 @@
 
 * Logs out a user
 
-### Systems
+### Cars
 
-`GET /api/systems/`
+`GET /api/cars/`
 
-* Returns the information for all systems
+* Returns the information for all cars
 
-`POST /api/systems/`
+`POST /api/cars/`
 
-* Creates a new system
+* Creates a new car
 
-`GET /api/systems/:id`
+`GET /api/cars/:id`
 
-* Returns the information for one system
+* Returns the information for one car
 
-`DELETE /api/systems/:id`
+`PUT /api/cars/:id`
 
-* Deletes a system
+* Updates a car
 
-### Characters
+`DELETE /api/cars/:id`
 
-`GET /api/characters/`
+* Deletes a car
 
-* Returns the information for all characters
+### Reviews
 
-`POST /api/characters/`
+`GET /api/cars/:id/reviews`
 
-* Creates a new character
+* Returns the reviews for a car
 
-`GET /api/characters/:id`
+`POST /api/reviews`
 
-* Returns the information for one character
+* Creates a new review for a car
 
-`PUT /api/characters/:id`
+`PUT /api/reviews/:id`
 
-* Edits the information for one character
+* Edits the information for one review
 
-`DELETE /api/characters/:id`
+`DELETE /api/reviews/:id`
 
-* Deletes a character
-
-`POST /api/characters/:id/comments/`
-
-* Creates a new comment for a specific character
-
-### Comments
-
-`PUT /api/comments/:id`
-
-* Edits a comment
-
-`DELETE /api/comments/:id`
-
-* Deletes a comment
+* Deletes a review
 
 ### Images
+
+`GET /api/cars/:id/images`
+
+* Returns the images for a car
 
 `POST /api/images/`
 
 * Creates a new image
 
+`PUT /api/images/:id`
+
+* Edits the information for one image
+
 `DELETE /api/images/:id`
 
 * Deletes an image
+
+### Saved Cars
+
+`GET /api/users/:id/saved-cars`
+
+* Returns the saved cars for a user
+
+`POST /api/saved-cars`
+
+* Adds a new saved car to a user
+
+`DELETE /api/saved-cars`
+
+* Removes a car from the user's saved cars list
