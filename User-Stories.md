@@ -79,6 +79,27 @@
     * I can click "Delete" to permanently delete a Car I have posted.
       * So that when I realize I no longer want to sell that Car, I can easily remove it.
 
+### Create a new Image
+
+* As a logged in user, I want to be able to post a new Image for a Car I have available for sale.
+  * When I'm on the `/cars/:id/images` page:
+    * I can submit a new Image using the new images form.
+      * So that I can add images for my cars that are for sale.
+
+### Viewing Images
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of Images for a car.
+  * When I'm on the `/cars/:id` page:
+    * I can view the Images that were posted for a particular car.
+      * So that I can see Images of a Car that might interest me.
+
+### Deleting Images
+
+* As a logged in user, I want to be able to delete my Images by clicking a Delete button associated with the Images belonging to a particular Car for sale.
+  * When I'm on the `/cars/:id/images`, or `/users/:id/cars` pages:
+    * I can click "Delete" to permanently delete an Image I have posted.
+      * So that when I realize I no longer want to have a particular Image for a car, I can easily remove it.
+
 ## Reviews
 
 ### Create a new Review
@@ -108,29 +129,6 @@
   * When I'm on the `/cars/:id/reviews` page:
     * I can click "Delete" to permanently delete a Review I have posted.
       * So that when I realize I no longer want to leave a Review for a car, I can easily remove it.
-
-## Images
-
-### Create a new Image
-
-* As a logged in user, I want to be able to post a new Image for a Car I have available for sale.
-  * When I'm on the `/cars/:id/images` page:
-    * I can submit a new Image using the new images form.
-      * So that I can add images for my cars that are for sale.
-
-### Viewing Images
-
-* As a logged in _or_ logged out user, I want to be able to view a selection of Images for a car.
-  * When I'm on the `/cars/:id` page:
-    * I can view the Images that were posted for a particular car.
-      * So that I can see Images of a Car that might interest me.
-
-### Deleting Images
-
-* As a logged in user, I want to be able to delete my Images by clicking a Delete button associated with the Images belonging to a particular Car for sale.
-  * When I'm on the `/cars/:id/images`, or `/users/:id/cars` pages:
-    * I can click "Delete" to permanently delete an Image I have posted.
-      * So that when I realize I no longer want to have a particular Image for a car, I can easily remove it.
 
 ## Saved Cars
 
