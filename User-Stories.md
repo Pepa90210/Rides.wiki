@@ -130,7 +130,7 @@
     * I can click "Delete" to permanently delete a Review I have posted.
       * So that when I realize I no longer want to leave a Review for a car, I can easily remove it.
 
-## Extra Features
+## Extra Car Features
 
 ### Add Extra Features to Cars
 
@@ -138,6 +138,13 @@
   * When I'm on the `/cars/:id/extra-features` page:
     * I can add extra features to my car using the Extra Features form.
       * So that I can add extra features to the car I have for sale.
+
+### Viewing Extra Features on Cars
+
+* As a logged in _or_ logged out user, I want to be able to view the extra features on a car.
+  * When I'm on the `/cars/:id/` page:
+    * I can view the extra features of a car I am interested in.
+      * So that I can decide if I am still interested in this particular car.
 
 ### Remove Extra Features from Cars
 
