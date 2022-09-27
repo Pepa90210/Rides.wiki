@@ -82,10 +82,6 @@
 
 * Creates a new image
 
-`PUT /api/images/:id`
-
-* Edits the information for one image
-
 `DELETE /api/images/:id`
 
 * Deletes an image
