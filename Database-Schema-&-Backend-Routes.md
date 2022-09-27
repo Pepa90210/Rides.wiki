@@ -72,20 +72,6 @@
 
 * Deletes a review
 
-### Images
-
-`GET /api/cars/:id/images`
-
-* Returns the images for a car
-
-`POST /api/images`
-
-* Creates a new image
-
-`DELETE /api/images/:id`
-
-* Deletes an image
-
 ### Saved Cars
 
 `GET /api/users/:id/saved-cars`
@@ -113,3 +99,17 @@
 `DELETE /api/features/:id`
 
 * Remove a feature from a car
+
+### Images
+
+`GET /api/cars/:id/images`
+
+* Returns the images for a car
+
+`POST /api/images`
+
+* Creates a new image
+
+`DELETE /api/images/:id`
+
+* Deletes an image
