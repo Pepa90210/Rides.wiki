@@ -12,7 +12,7 @@ Rides is a website for users to research and request additional information on c
 
 ## 2. Cars
 
-* Logged in users can create a car for sale.
+* Logged in users can create a car for sale with images.
 * Logged in _or_ logged out users can view a selection of cars with filtered results.
 * Logged in _or_ logged out users can view a specific cars details.
 * Logged in users can view the cars they have available for sale in their 'Your Garage' List.
@@ -26,11 +26,9 @@ Rides is a website for users to research and request additional information on c
 * Logged in users can update the reviews they have left on cars.
 * Logged in users can delete the reviews they have left on cars.
 
-## 4. Images
+## 4. Extra Car Features
 
-* Logged in users can add images to the cars they have for sale.
-* Logged in _or_ logged out users can view the images of cars.
-* Logged in users can delete images to the cars they have for sale.
+* 
 
 ## 5. Saved Cars
 
