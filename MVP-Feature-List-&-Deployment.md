@@ -26,6 +26,8 @@ Rides is a website for users to research and request additional information on c
 * Logged in users can update the reviews they have left on cars.
 * Logged in users can delete the reviews they have left on cars.
 
+## Future Features
+
 ## 4. Extra Car Features
 
 * 
