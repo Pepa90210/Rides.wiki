@@ -125,13 +125,6 @@
     * I can view the Images that were posted for a particular car.
       * So that I can see Images of a Car that might interest me.
 
-### Updating Images
-
-* As a logged in user, I want to be able to edit my Images by clicking an Edit button associated with the Images belonging to a particular Car for sale.
-  * When I'm on the `/cars/:id/images` page:
-    * I can click "Edit" to make permanent changes to Images I have posted.
-      * So that I can fix any errors I make in my Images.
-
 ### Deleting Images
 
 * As a logged in user, I want to be able to delete my Images by clicking a Delete button associated with the Images belonging to a particular Car for sale.
