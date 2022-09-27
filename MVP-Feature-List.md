@@ -1,4 +1,4 @@
-## MVP Feature List
+# MVP Feature List
 
 Rides is a website for users to research and request additional information on cars that they might be interested in purchasing.  It also offers users the ability to post their own vehicles for sale.
 
@@ -48,5 +48,8 @@ Rides is a website for users to research and request additional information on c
 
 * When submitting images, the logged in user can upload image files of approved file extensions.
 
-## Deployment
+# Deployment
 
+## Hosting on Heroku
+
+* The site will be hosted on Heroku using the Heroku Postgres add-on.
