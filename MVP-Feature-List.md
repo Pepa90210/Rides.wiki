@@ -32,13 +32,13 @@ Rides is a website for users to research and request additional information on c
 * Logged in _or_ logged out users can view the images of cars.
 * Logged in users can delete images to the cars they have for sale.
 
-## Bonus Features
-
 ## 5. Saved Cars
 
 * Logged in users can add cars to their Saved Cars List.
 * Logged in users can view their Saved Cars in their Saved Cars List.
 * Logged in users can delete cars from the Saved Cars List.
+
+## Bonus Features
 
 ## 6. Contact Seller
 
