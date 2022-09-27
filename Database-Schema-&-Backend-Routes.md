@@ -82,7 +82,7 @@
 
 * Add a feature to a car
 
-`DELETE /api/features/:id`
+`DELETE /api/cars/features/:id`
 
 * Remove a feature from a car
 
