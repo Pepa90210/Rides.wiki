@@ -30,7 +30,9 @@ Rides is a website for users to research and request additional information on c
 
 ## 4. Extra Car Features
 
-* 
+* Logged in users can add extra features to the cars they have for sale.
+* Logged in _or_ logged out users can view the extra features that a car has on the car's detail page.
+* Logged in users can remove extra features from the cars they have for sale.
 
 ## 5. Saved Cars
 
