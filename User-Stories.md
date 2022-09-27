@@ -132,7 +132,7 @@
 
 ## Extra Car Features
 
-### Add Extra Features to Cars
+### Create Extra Features to Cars
 
 * As a logged in user, I want to be able to add extra features to a car I have for sale.
   * When I'm on the `/cars/:id/extra-features` page:
@@ -146,7 +146,7 @@
     * I can view the extra features of a car I am interested in.
       * So that I can decide if I am still interested in this particular car.
 
-### Remove Extra Features from Cars
+### Deleting Extra Features from Cars
 
 * As a logged in user, I want to be able to remove extra features from a car I have for sale.
   * When I'm on the `/cars/:id/extra-features` page:
