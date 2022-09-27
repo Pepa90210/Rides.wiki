@@ -34,7 +34,7 @@
 ## View Car Details
 ### Image 1
 
-![car-details-1](https://user-images.githubusercontent.com/103540391/192585791-876d3607-2b15-4c57-8f63-3e2e740193ce.jpg)
+![car-details-1](https://user-images.githubusercontent.com/103540391/192603836-f6de6bf4-16f1-47d5-82c4-8d64c82f4dcb.jpg)
 
 ### Image 2 (Bonus)
 
