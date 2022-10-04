@@ -60,7 +60,7 @@
 
 * Returns the reviews for a car
 
-`POST /api/reviews`
+`POST /api/cars/:id/reviews`
 
 * Creates a new review for a car
 
