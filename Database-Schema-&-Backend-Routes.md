@@ -72,6 +72,22 @@
 
 * Deletes a review
 
+### Images
+
+`GET /api/cars/:id/images`
+
+* Returns the images for a car
+
+`POST /api/images`
+
+* Creates a new image
+
+`DELETE /api/images/:id`
+
+* Deletes an image
+
+## Bonus Routes Below
+
 ### Car Features
 
 `GET /api/cars/:id/features`
@@ -99,17 +115,3 @@
 `DELETE /api/cars/:id/saved-cars`
 
 * Removes a car from the user's saved cars list
-
-### Images
-
-`GET /api/cars/:id/images`
-
-* Returns the images for a car
-
-`POST /api/images`
-
-* Creates a new image
-
-`DELETE /api/images/:id`
-
-* Deletes an image
